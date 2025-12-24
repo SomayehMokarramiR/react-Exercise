@@ -1,0 +1,66 @@
+/* Change Learnin */
+
+.change-learning {
+  margin-top: 8rem;
+}
+.change-learning .container {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+.change-learning__title {
+  font-size: 45px;
+  line-height: 58px;
+  color: #000;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+.change-learning__title span {
+  color: #3f53d8;
+}
+
+.change-learning__wrapperItemCards {
+  padding: 0 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.change-learning__itemCard {
+  width: 31%;
+  padding: 4rem 0.6rem;
+  margin: 1rem 0.8rem;
+  border-radius: 8px;
+  background-color: var(--white);
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  -ms-border-radius: 8px;
+  -o-border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  display: inline-block;
+  text-align: right;
+}
+
+.change-learning__itemLink {
+  font-size: 20px;
+  color: #000;
+  font-weight: bold;
+}
+.change-learning__itemSvg {
+  width: 3.2rem;
+  height: 3.2rem;
+  /* color:#fff; */
+}
+.change-learning__itemSvg ::after {
+  content: "";
+  background-color: #3f53d8;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 100%;
+  -webkit-border-radius: 100%;
+  -moz-border-radius: 100%;
+  -ms-border-radius: 100%;
+  -o-border-radius: 100%;
+}

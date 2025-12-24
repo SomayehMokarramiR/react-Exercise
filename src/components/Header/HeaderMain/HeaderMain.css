@@ -1,0 +1,114 @@
+/* header main */
+
+.header-main {
+  background-color: var(--primary-color);
+  color: var(--white) !important;
+  display: flex;
+  align-items: center;
+  min-height: 100px;
+  font-weight: 600;
+  font-size: 1rem;
+}
+.header-main .container {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+.header-main__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-main__rigth {
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  gap: 7rem;
+  /* margin-right: 20px; */
+}
+.header-main__logo {
+  width: 150px;
+}
+.header-main__nav {
+  display: flex;
+  gap:30px;
+}
+.header-main__navLink {
+  color: var(--white) !important;
+  font-size: 1.1rem;
+}
+.header-main__left {
+  color: var(--white);
+  display: flex;
+  text-align: center;
+  gap: 48px;
+  /* margin-left: 20px; */
+}
+
+.header-main__buyBtn {
+  background-color: transparent;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  -ms-border-radius: 8px;
+  -o-border-radius: 8px;
+  border: 1px solid var(--white);
+  padding: 8px 27px;
+  display: flex;
+}
+.header-main__buyBtn button {
+  color: var(--white) !important;
+  background-color: transparent;
+  border: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.header-main__buyBtn p {
+  color: var(--white) !important;
+}
+
+.header-main__buySvg {
+  width: 25px;
+  color: #fff;
+  background-color: transparent;
+}
+.header-main__Btns {
+  display: flex;
+  gap: 18px;
+}
+.header-main__searchBtn {
+  background: transparent;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  -ms-border-radius: 8px;
+  -o-border-radius: 8px;
+  border: 1px solid var(--white);
+  padding: 3px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header-main__searchSvg {
+  width: 25px;
+  color: #fff;
+}
+.header-main__circledBtn {
+  background: transparent;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  -ms-border-radius: 8px;
+  -o-border-radius: 8px;
+  border: 1px solid var(--white);
+  padding: 3px 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header-main__circleSvg {
+}

@@ -1,0 +1,224 @@
+
+:root {
+  --primary-color: #3f53d8;
+  --secondary-color: #7a7a7a;
+  --white: #fff;
+  --green-blue: #45c9c1;
+
+  --grey: #d2d2d2;
+  --dark: #3b3735;
+  --app-bg: #b6b2b0;
+}
+
+html {
+  box-sizing: border-box;
+  font-size: 62.5%; /* 10px */
+}
+
+*,
+*:after,
+*:before {
+  box-sizing: inherit;
+}
+
+body {
+  line-height: 1.6;
+  font-size: 1.6rem;
+  font-family: "Yekan Bold";
+  /* font-family: "Yekan Bold", Arial, Helvetica, sans-serif; */
+  background-color: var(--white);
+  color: var(--secondary-color);
+}
+a {
+  text-decoration: none;
+}
+
+/*
+
+-- Reset Style --
+
+*/
+
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+body {
+  line-height: 1;
+}
+ol,
+ul {
+  list-style: none;
+}
+blockquote,
+q {
+  quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+
+
+/* ------ */
+/* Grid css */
+/* Container استاندارد */
+.container {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;     /* پایه */
+  /* padding-right: 1rem;
+  padding-left: 1rem; */
+  margin-right: auto;
+  margin-left: auto;
+}
+
+
+@media (min-width: 576px) {
+  .container { max-width: 540px; }
+}
+@media (min-width: 768px) {
+  .container { max-width: 720px; }
+}
+@media (min-width: 992px) {
+  .container { max-width: 960px; }
+}
+@media (min-width: 1200px) {
+  .container { max-width: 1140px; }
+}
+@media (min-width: 1400px) {
+  .container { max-width: 1325px; }
+} 
+
+
+
+/* ---------- */ 
+
+/* font css */
+@font-face {
+  font-family: "Yekan";
+  src: url("/fonts/yekan/fonnts.com-YekanBakh-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Yekan Bold";
+  src: url("../public/fonts/yekan/fonnts.com-YekanBakh-Bold.ttf") format("truetype");
+}
+/* ----------- */
+/* medaia query Responsive */
+
+.footer__wrapperbottom {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }

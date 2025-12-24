@@ -1,0 +1,116 @@
+/* Language */
+
+.Language {
+  margin-top: 6rem;
+  background-color: var(--green-blue);
+  background-image: url(/images/map-ban1.png);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #fff;
+  overflow: hidden;
+  max-height: fit-content;
+}
+.Language .container {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+.Language__wrapper {
+  display: flex;
+}
+.Language__rigth {
+  flex-basis: 40%;
+}
+.Language__desc {
+  font-size: 1.3rem;
+  font-weight: 400;
+  padding: 5rem 0 2rem 0;
+  line-height: 2rem;
+}
+.Language-flags {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  /* margin-top: -10px; */
+}
+.Language-flag {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 100%;
+  -webkit-border-radius: 100%;
+  -moz-border-radius: 100%;
+  -ms-border-radius: 100%;
+  -o-border-radius: 100%;
+  border: 0.4rem solid var(--white);
+}
+.Language__wrapperStartBtn{
+  display: flex;
+  justify-items: center;
+}
+.Language__startBtn {
+  padding:13px 12px;
+  background: #0a1425;
+  color: #fff;
+  border-color: #0a1425 !important;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1rem;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  -ms-border-radius: 8px;
+  -o-border-radius: 8px;
+  margin-top: 20px;
+}
+.Language_center {
+  margin: 12rem auto;
+  text-align: center !important;
+}
+.Language_center__top {
+  display: inline-block;
+  padding: 20px 42px;
+  margin: 8px 5px;
+  background-color: var(--white);
+  border-radius: 24px;
+  -webkit-border-radius: 24px;
+  -moz-border-radius: 24px;
+  -ms-border-radius: 24px;
+  -o-border-radius: 24px;
+  margin: 2rem auto;
+  font-weight: 700;
+  font-size: 2.5rem;
+  line-height: 2.5rem;
+  white-space: nowrap;
+  color: #000;
+  text-align: center;
+}
+
+.Language_center__bottom {
+  display: inline-block;
+  padding: 20px 30px;
+  margin: 8px 5px;
+  background-color: #3f53d8;
+  border-radius: 24px;
+  -webkit-border-radius: 24px;
+  -moz-border-radius: 24px;
+  -ms-border-radius: 24px;
+  -o-border-radius: 24px;
+  margin: 0 auto;
+  font-weight: 700;
+  font-size: 2.5rem;
+  line-height: 2.5rem;
+  white-space: nowrap;
+  color: var(--white);
+  text-align: center;
+}
+.Language__left {
+  position: relative;
+  bottom: -11rem;
+  left: -2rem;
+}
+.Language__leftImg {
+  max-width: 345px;
+  max-height: 468px;
+}

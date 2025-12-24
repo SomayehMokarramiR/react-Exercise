@@ -1,0 +1,44 @@
+/*  TitlesCourses*/
+
+.titles-courses {
+  margin-top: 5rem;
+}
+.titles-courses.container {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+.titles-courses__wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.titles-courses__box {
+  width: 30rem;
+  text-align: center;
+  text-overflow: ellipsis !important;
+
+}
+
+.titles-courses__box small {
+  color: #3f53d8;
+  font-size: 3rem;
+  font-weight: bold;
+}
+.titles-courses__count {
+  font-size: 48px;
+  font-weight: bold;
+  color: #000;
+}
+.titles-courses__title {
+  font-size: 25px;
+  font-weight: bold;
+  color: #000;
+  line-height: 25px;
+}
+.titles-courses__desc {
+  margin-top: 1.5rem;
+  text-overflow: ellipsis !important;
+  /* overflow: hidden !important; */
+}
